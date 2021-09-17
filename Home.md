@@ -31,4 +31,6 @@ The row for KaizPatchX will have `not available` as a default.
 
 The row for fixRTM will have `not available` as a default if the row RTM doesn't have the version which refers 1.12.2 or 2.x.x.
 
+If the version is `drop`, the row will be omitted even if shown by default.
+
 Other rows will be omitted if not specified.
