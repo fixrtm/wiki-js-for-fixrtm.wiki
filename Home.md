@@ -34,3 +34,11 @@ The row for fixRTM will have `not available` as a default if the row RTM doesn't
 If the version is `drop`, the row will be omitted even if shown by default.
 
 Other rows will be omitted if not specified.
+
+## Anchor macro
+
+The macro to add a custom anchor target.
+
+```
+#!anchor anchor name
+```
