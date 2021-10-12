@@ -8,9 +8,9 @@ This wiki will include information about additional features added by this repos
 `````markdown
 ```#!versions
 fixrtm=available(unknown)
-fixrtm.snapshot=1.0
+fixrtm.pre=1.0
 kaiz=available(unknown)
-kaiz.candidate=1.3.0RC
+kaiz.pre=1.3.0RC
 rtm=1.12.2
 ```
 `````
@@ -20,9 +20,9 @@ This will make available version table.
 | mod                           | version            |
 | ----------------------------- | ------------------ |
 | fixRTM                        | available(unknown) |
-| fixRTM(SNAPSHOT)              | 1.0                |
+| fixRTM(pre release)           | 1.0                |
 | KaizPatchX                    | available(unknown) |
-| KaizPatchX(Release Candidate) | 1.3.0RC            |
+| KaizPatchX(pre release)       | 1.3.0RC            |
 | RTM                           | 1.12.2             |
 
 All keys are optional.
