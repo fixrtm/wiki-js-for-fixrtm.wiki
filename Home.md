@@ -42,3 +42,24 @@ The macro to add a custom anchor target.
 ```
 #!anchor anchor name
 ```
+
+## `github:`, `fixrtm:`, `kaiz:`, and `anatawa12:` URI schema
+
+### `github:` URI schema
+
+The `github:` takes the following syntax:
+
+- `github:<user>`
+- `github:<user>/<repo>`
+- `github:<user>/<repo>@<commit-or-tag-or-branch>`
+- `github:<user>/<repo>@<commit-or-tag-or-branch>/<path>`
+- `github:<user>/<repo>#<issue-or-pull-request-id>`
+
+Each syntax accepts `#<hash>` as anchor access.
+
+### Others
+
+- `fixrtm:` is a alias of `github:fixrtm/fixRTM` or `github:fixrtm`.
+- `kaiz:` is a alias of `github:Kai-Z-JP/KaizPatchX` or `github:Kai-Z-JP`.
+- `anatawa12:` is a alias of `github:anatawa12`.
+
